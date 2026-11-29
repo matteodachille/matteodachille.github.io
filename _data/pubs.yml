@@ -1,16 +1,29 @@
 ---
 
+- title: The Poissonian limit of a model inspired by the one-dimensional ERAP, and its application to satellite data
+  authors : J. Levillain, P. Moyal and A. Schlather
+  upcoming: True
+  preprint: True
+  published: False
+  submitted : False
+  #halurl: "https://hal.science/hal-05679744"
+  year: 2026
+  npages: 21
+  abstract: 'We consider a model of particle tracking in one dimension studied by Quarck in which \(n\) independent random points of the interval \([0,1]\) are shifted by i.i.d. noise at a common scale \(\varepsilon_n>0\). We prove that, if \(\varepsilon_n=\alpha n^{-2}+\mathbf{o}(n^{-2})\) for some \(\alpha>0\) when \(n\to \infty\), then in the latter limit the total number of consecutive swaps in the shifted sample w.r.t. its order statistics converges in distribution to a Poisson random variable with a parameter depending explicitly on the product of \(\alpha\), the mean absolute difference of the shifts and the \(L^2\)-norm of the density of points. We compare the statistical criterion implied by this theorem to numerical simulations based on real terrain maps, and discuss both its usefulness and limitations.'
+  #pdf: 'assets/convipvtdlpq.pdf'
+  #rg: 408236427
+  arxivurl: "https://arxiv.org/abs/2611.33038"
+  arxivcode: "2611.33038"
 
 - title: Convergence towards Ideal Poisson-Voronoi tessellations with a focus on Diestel-Leader graphs
   authors : A. Khezeli
   upcoming: True
   preprint: True
   published: False
-  submitted : False
+  submitted : True
   halurl: "https://hal.science/hal-05679744"
   year: 2026
   npages: 52
-  submitted: True
   abstract: 'We provide necessary and sufficient conditions for convergence towards a unique IPVT on any proper pointed measured metric space. The conditions are that the volume function, when composed with \(\log\), is regularly varying and that the limit of the uniform probability measure on a large ball exists in the horocompactification.
     As an application we prove convergence towards a unique IPVT for higher rank symmetric spaces, which solves an open problem of <a href="https://annals.math.princeton.edu/articles/22425" target="_blank">[FMW23]</a>.
     Versions of this theorem are provided for graphs and edge-measured graphs, where a natural parameter \(\xi\) appears. We prove independence on \(\xi\) in a specific sense under mild assumptions, which answers an open problem of <a href="https://doi.org/10.1214/25-AOP1781" target="_blank">[DACELÜ23]</a>. As a main example, we show that the latter holds for the IPVT of Diestel-Leader graphs. We also focus on further properties of this example, in particular, that its IPVT cells are distinguishable, providing the first Cayley graph with this property.'

@@ -18,7 +18,7 @@ I have/had the pleasure of supervising the following **18** students:
 {: style="font-size: 16px" }
 
 
-### M2 research internship
+### M2 research internships
 
 <!--
 #### 2022
