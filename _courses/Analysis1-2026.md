@@ -63,3 +63,4 @@ Pour le materiel de cours ainsi que les annonces communs voir : <br/> [https://a
 | 17 | 18.11  |  <u>Cours</u> : Primitives de la forme $$\int^x \sin^q{(t)}\cos^p{(t)} dt $$, avec $$ q,p \in \mathbb{N}^*$$, exemple. <br/><u>TD</u> : Fiche TD 3, Ex 3-5, Ex 3-6 : 1-2-3-4 |
 | 18 | 24.11  |  <u>Cours</u> : Primitives de la forme $$\int^x f(\sin{(t)}\cos{(t)}) dt $$, avec $$f$$ une fraction rationnelle. <br/><u>TD</u> : Fiche TD 3, Ex 3-6: 5-6-7, Ex 3-7, Ex 3-8 : 1. |
 | 19 | 25.11  |  <u>Cours</u> : Calculs d'intégrales. <br/><u>TD</u> : Fiche TD 3, Ex 3-8: 2-3, Ex 3-9: 1-2-3, Ex 3-10: 1, Ex 3-11: 1. |
+| 20 | 30.11  |  <u>TD</u> : Fiche TD 3, Ex 3-10: 2-3-4-5-6, Ex 3-11: 3-4-5-6-7-8-9-10-11-12 |
