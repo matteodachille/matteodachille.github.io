@@ -19,11 +19,11 @@ groupnumber : 1
 <a style="color: red; font-weight: bold;">News</a> : [notes de l'interro du 5/10/26](/downloads/Notes-Analyse1-L1Math26_27.pdf){:target="_blank"} <br/>
 
 
-<!-- Calendly link widget begin -->
+<!-- Calendly link widget begin
 <a style="color: red; font-weight: bold;">Consultation des copies</a><link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <a href="" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/matteopdachille/consultation-des-copies-interro-5-10-2026?hide_event_type_details=0&hide_gdpr_banner=1'});return false;">: cliquez ici pour reserver un créneau</a>
-<!-- Calendly link widget end -->
+ Calendly link widget end -->
 
 
 
@@ -64,3 +64,4 @@ Pour le materiel de cours ainsi que les annonces communs voir : <br/> [https://a
 | 18 | 24.11  |  <u>Cours</u> : Primitives de la forme $$\int^x f(\sin{(t)}\cos{(t)}) dt $$, avec $$f$$ une fraction rationnelle. <br/><u>TD</u> : Fiche TD 3, Ex 3-6: 5-6-7, Ex 3-7, Ex 3-8 : 1. |
 | 19 | 25.11  |  <u>Cours</u> : Calculs d'intégrales. <br/><u>TD</u> : Fiche TD 3, Ex 3-8: 2-3, Ex 3-9: 1-2-3, Ex 3-10: 1, Ex 3-11: 1. |
 | 20 | 30.11  |  <u>TD</u> : Fiche TD 3, Ex 3-10: 2-3-4-5-6, Ex 3-11: 3-4-5-6-7-8-9-10-11-12 |
+| 21 | 1.12  |  <u>TD</u> : Fiche TD 3, Ex 3-13. <u>Cours</u> : équations différentielles linéaires du premier ordre : solution générale, solution particulière, forme générale des solutions de l'équation différentielle homogène associée. Exemple. Recherche d'une solution particulière : méthodes de la variation de la constante et de la dérivée totale. Deux exemples. |
