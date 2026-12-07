@@ -65,3 +65,7 @@ Pour le materiel de cours ainsi que les annonces communs voir : <br/> [https://a
 | 19 | 25.11  |  <u>Cours</u> : Calculs d'intégrales. <br/><u>TD</u> : Fiche TD 3, Ex 3-8: 2-3, Ex 3-9: 1-2-3, Ex 3-10: 1, Ex 3-11: 1. |
 | 20 | 30.11  |  <u>TD</u> : Fiche TD 3, Ex 3-10: 2-3-4-5-6, Ex 3-11: 3-4-5-6-7-8-9-10-11-12 |
 | 21 | 1.12  |  <u>TD</u> : Fiche TD 3, Ex 3-13. <u>Cours</u> : équations différentielles linéaires du premier ordre : solution générale, solution particulière, forme générale des solutions de l'équation différentielle homogène associée. Exemple. Recherche d'une solution particulière : méthodes de la variation de la constante et de la dérivée totale. Deux exemples. |
+| 22 | 7.12  |  <u>TD</u> : Fiche TD 4, Ex 4-1: 1-2-3-4-5-6, Ex 4-2: 1-2-3 |
+| 23 | 8.12  |  <u>TD</u> : |
+| 24 | 9.12  |  <u>Cours</u> : <u>TD</u> : |
+| 25 | 11.12 |  <u>TD</u> : |
