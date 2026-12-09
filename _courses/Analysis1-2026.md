@@ -66,6 +66,6 @@ Pour le materiel de cours ainsi que les annonces communs voir : <br/> [https://a
 | 20 | 30.11  |  <u>TD</u> : Fiche TD 3, Ex 3-10: 2-3-4-5-6, Ex 3-11: 3-4-5-6-7-8-9-10-11-12 |
 | 21 | 1.12  |  <u>TD</u> : Fiche TD 3, Ex 3-13. <u>Cours</u> : équations différentielles linéaires du premier ordre : solution générale, solution particulière, forme générale des solutions de l'équation différentielle homogène associée. Exemple. Recherche d'une solution particulière : méthodes de la variation de la constante et de la dérivée totale. Deux exemples. |
 | 22 | 7.12  |  <u>TD</u> : Fiche TD 4, Ex 4-1: 1-2-3-4-5-6, Ex 4-2: 1-2-3 |
-| 23 | 8.12  |  <u>TD</u> : Fiche TD 4, Ex 4-3: 1-2-3, Ex 4-4: 1 <u>Cours</u> : équations différentielles linéaires du second ordre à coefficients constants |
-| 24 | 9.12  |  <u>Cours</u> : <u>TD</u> : |
+| 23 | 8.12  |  <u>TD</u> : Fiche TD 4, Ex 4-3: 1-2-3, Ex 4-4: 1 <u>Cours</u> : équations différentielles linéaires du second ordre à coefficients constants. Solution de l'équation homogène associée. |
+| 24 | 9.12  |  <u>Cours</u> : Recherche de la solution particulière : second membre de la forme $$Q(x)e^{\alpha x}\cos{\beta x}$$ ou $$Q(x)e^{\alpha x}\sin{\beta x}$$, avec $$Q(x)$$ un polynôme. Deux exemples. <u>TD</u> : Fiche TD 4, Ex 4-4: 2 , Ex 4-6: 1 |
 | 25 | 11.12 |  <u>TD</u> : |
