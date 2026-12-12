@@ -17,10 +17,3 @@ classnumber: 1
 ### Programme synthétique
 
 Fonctions et graphes, limites et continuité, développements limités, dérivée, courbes paramétrées, comportement des fonctions sur un intervalle fermé borné, développements limités d'ordre $$\geq 2$$, équations différentielles, primitives et intégrales, fonctions de plusieurs variables.
-
-
-<!--
-### Indicative program
-- Functions and graphs
-- limits and continuity; Taylor expansion and derivatives; parametric curves; behavior of functions on a closed and bounded interval; Taylor expansion of order greater than 2; simple ordinary differential equations; simple primitives and integrals; some hints about multivariable Calculus.
--->
