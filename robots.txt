@@ -1,2 +1,2 @@
 User-agent: *
-# Disallow all web crawlers from accessing the following pages:
+Disallow: /

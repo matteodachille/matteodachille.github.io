@@ -17,61 +17,61 @@ order: 3
 ### Mathematical Statistical Physics School
 {: .no_toc}
 *10–21 May 2027*
-<a href="https://math-statphys.sciencesconf.org/" target="_blank"><img style="max-height:78px; max-width:220px; position:relative; float:right; margin:0 0 8px 12px; border:0;" src="{{ site.baseurl }}assets/activities/mathematical-statistical-physics-school.webp" alt="Mathematical Statistical Physics School, Les Houches, 10–21 May 2027" /></a>
+<a href="https://math-statphys.sciencesconf.org/" target="_blank" rel="noopener noreferrer"><img style="max-height:78px; max-width:220px; position:relative; float:right; margin:0 0 8px 12px; border:0;" src="{{ site.baseurl }}assets/activities/mathematical-statistical-physics-school.webp" alt="Mathematical Statistical Physics School, Les Houches, 10–21 May 2027" /></a>
 
 📍 **Les Houches, France**
 
 
-**Link:** [Website](https://math-statphys.sciencesconf.org/){:target="_blank"}
+**Link:** [Website](https://math-statphys.sciencesconf.org/){:target="_blank" rel="noopener noreferrer"}
 
 ---
 
 ### Seed Seminar of Mathematics and Physics
 {: .no_toc}
 *September 2021 – present*
-<a href="https://seedseminar.pages.math.cnrs.fr/" target="_blank"><img style="max-height:78px; max-width:125px; position:relative; float:right; margin:0 0 8px 12px; border:0;" src="{{ site.baseurl }}assets/activities/seed-seminar.webp" alt="Seed Seminar of Mathematics and Physics" /></a>
+<a href="https://seedseminar.pages.math.cnrs.fr/" target="_blank" rel="noopener noreferrer"><img style="max-height:78px; max-width:125px; position:relative; float:right; margin:0 0 8px 12px; border:0;" src="{{ site.baseurl }}assets/activities/seed-seminar.webp" alt="Seed Seminar of Mathematics and Physics" /></a>
 
 📍 **Institut Henri Poincaré**, **Institut des Hautes Études Scientifiques**
 
-**Links:** [Website](https://seedseminar.pages.math.cnrs.fr/){:target="_blank"} ·
-[YouTube channel](https://www.youtube.com/channel/UCFHIbgMuNF8MNdEhDgAul9g/featured){:target="_blank"}
+**Links:** [Website](https://seedseminar.pages.math.cnrs.fr/){:target="_blank" rel="noopener noreferrer"} ·
+[YouTube channel](https://www.youtube.com/channel/UCFHIbgMuNF8MNdEhDgAul9g/featured){:target="_blank" rel="noopener noreferrer"}
 
 **Kick-off events at IHP**
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:8px 0 16px;">
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Poincar%C3%A9%20(IHP)%3A-,18%20October%202023,-%E2%80%A2%20Kick%2Doff" target="_blank">18 Oct 2023</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Junchen%20Rong-,17%20January%202024,-%E2%80%A2%20Kick%2Doff" target="_blank">17 Jan 2024</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Anna%20Ritz%2DZwilling-,27%20March%202024,-%E2%80%A2%20Kick%2Doff" target="_blank">27 Mar 2024</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Claudia%20Fevola-,6%20November%202024,-%E2%80%A2%20Kick%2Doff" target="_blank">6 Nov 2024</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Claudia%20Rella-,12%20February%202025,-%E2%80%A2%20Kick%2Doff" target="_blank">12 Feb 2025</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=L%C3%A9onie%20Papon-,4%20June%202025,-%E2%80%A2%20Kick%2Doff" target="_blank">4 Jun 2025</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Lucas%20D%27Alimonte-,29%20October%202025,-%E2%80%A2%20Kick%2Doff" target="_blank">29 Oct 2025</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Julien%20Weibel-,28%20January%202026,-%E2%80%A2%20Kick%2Doff" target="_blank">28 Jan 2026</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Roberta%20Angius-,22%20April%202026,-%E2%80%A2%20Kick%2Doff" target="_blank">22 Apr 2026</a>
-  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Jules%20Martel-,21%20October%202026,-%E2%80%A2%20Kick%2Doff" target="_blank">21 Oct 2026</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Poincar%C3%A9%20(IHP)%3A-,18%20October%202023,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">18 Oct 2023</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Junchen%20Rong-,17%20January%202024,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">17 Jan 2024</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Anna%20Ritz%2DZwilling-,27%20March%202024,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">27 Mar 2024</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Claudia%20Fevola-,6%20November%202024,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">6 Nov 2024</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Claudia%20Rella-,12%20February%202025,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">12 Feb 2025</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=L%C3%A9onie%20Papon-,4%20June%202025,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">4 Jun 2025</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Lucas%20D%27Alimonte-,29%20October%202025,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">29 Oct 2025</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Julien%20Weibel-,28%20January%202026,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">28 Jan 2026</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Roberta%20Angius-,22%20April%202026,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">22 Apr 2026</a>
+  <a style="padding:4px 8px; border:1px solid #ddd; border-radius:4px; white-space:nowrap;" href="https://seedseminar.pages.math.cnrs.fr/rooms/IHP/#:~:text=Jules%20Martel-,21%20October%202026,-%E2%80%A2%20Kick%2Doff" target="_blank" rel="noopener noreferrer">21 Oct 2026</a>
 </div>
 
 **IHES mornings**
 
-[Full list of talks](https://indico.math.cnrs.fr/category/800/){:target="_blank"}
+[Full list of talks](https://indico.math.cnrs.fr/category/800/){:target="_blank" rel="noopener noreferrer"}
 
 **Special days**
 
-- [7 June 2024 @ IHES](https://www.ihes.fr/en/matrix-models-seed-seminar/){:target="_blank"}
-- [25 April 2025 @ Institut Pascal](https://www.institut-pascal.universite-paris-saclay.fr/en/scientific-programs/seed-seminar-mathematics-and-physics){:target="_blank"}
+- [7 June 2024 @ IHES](https://www.ihes.fr/en/matrix-models-seed-seminar/){:target="_blank" rel="noopener noreferrer"}
+- [25 April 2025 @ Institut Pascal](https://www.institut-pascal.universite-paris-saclay.fr/en/scientific-programs/seed-seminar-mathematics-and-physics){:target="_blank" rel="noopener noreferrer"}
 
 ---
 
 ### Les Probabilités de Demain
 {: .no_toc}
 *September 2022 – present*
-<a href="https://indico.math.cnrs.fr/category/839/" target="_blank"><img loading="lazy" style="max-height:72px; max-width:72px; position:relative; float:right; margin:0 0 8px 8px; border:0;" src="{{ site.baseurl }}assets/activities/probabilites-de-demain-grand-est.webp" alt="Les Probabilités de Demain – Grand Est" /></a>
-<a href="https://indico.math.cnrs.fr/category/618/" target="_blank"><img loading="lazy" style="max-height:72px; max-width:72px; position:relative; float:right; margin:0 0 8px 8px; border:0;" src="{{ site.baseurl }}assets/activities/probabilites-de-demain-idf.webp" alt="Les Probabilités de Demain – Île-de-France" /></a>
+<a href="https://indico.math.cnrs.fr/category/839/" target="_blank" rel="noopener noreferrer"><img loading="lazy" style="max-height:72px; max-width:72px; position:relative; float:right; margin:0 0 8px 8px; border:0;" src="{{ site.baseurl }}assets/activities/probabilites-de-demain-grand-est.webp" alt="Les Probabilités de Demain – Grand Est" /></a>
+<a href="https://indico.math.cnrs.fr/category/618/" target="_blank" rel="noopener noreferrer"><img loading="lazy" style="max-height:72px; max-width:72px; position:relative; float:right; margin:0 0 8px 8px; border:0;" src="{{ site.baseurl }}assets/activities/probabilites-de-demain-idf.webp" alt="Les Probabilités de Demain – Île-de-France" /></a>
 
 📍 **Institut Henri Poincaré** pour l'Île-de-France <br/>
 📍 **IECL Metz-Nancy, IRMA Strasbourg, IRIMAS Mulhouse** pour le Grand Est
 
-**Links:** [Île-de-France](https://indico.math.cnrs.fr/category/618/){:target="_blank"} - [Grand Est](https://indico.math.cnrs.fr/category/839/){:target="_blank"}
+**Links:** [Île-de-France](https://indico.math.cnrs.fr/category/618/){:target="_blank" rel="noopener noreferrer"} - [Grand Est](https://indico.math.cnrs.fr/category/839/){:target="_blank" rel="noopener noreferrer"}
 
 ---
 
@@ -83,13 +83,13 @@ order: 3
 ### SuPerGRandMa Weekly Seminar
 {: .no_toc}
 *September 2023 – August 2025*
-<a href="https://www.imo.universite-paris-saclay.fr/~nicolas.curien/ERC.html" target="_blank"><img loading="lazy" style="max-height:78px; max-width:78px; position:relative; float:right; margin:0 0 8px 12px; border:0;" src="{{ site.baseurl }}assets/activities/supergrandma.webp" alt="SuPerGRandMa ERC logo" /></a>
+<a href="https://www.imo.universite-paris-saclay.fr/~nicolas.curien/ERC.html" target="_blank" rel="noopener noreferrer"><img loading="lazy" style="max-height:78px; max-width:78px; position:relative; float:right; margin:0 0 8px 12px; border:0;" src="{{ site.baseurl }}assets/activities/supergrandma.webp" alt="SuPerGRandMa ERC logo" /></a>
 
 📍 **Institut de Mathématiques d'Orsay**
 
 Weekly seminar of the ERC *SuPerGRandMa*.
 
-**Links:** [Website](https://www.imo.universite-paris-saclay.fr/~nicolas.curien/ERC.html#:~:text=Weekly%20SuPerGRandMa%20seminar.){:target="_blank"}
+**Links:** [Website](https://www.imo.universite-paris-saclay.fr/~nicolas.curien/ERC.html#:~:text=Weekly%20SuPerGRandMa%20seminar.){:target="_blank" rel="noopener noreferrer"}
 
 ---
 
@@ -105,7 +105,7 @@ Minisymposium at the
 
 23 and 25 June 2026
 
-[Conference website](https://17colfrro.sciencesconf.org/resource/page?id=1&forward-action=page&forward-controller=resource&lang=fr#:~:text=MS6%20%2D%20G%C3%A9om%C3%A9trie%20al%C3%A9atoire){:target="_blank"}
+[Conference website](https://17colfrro.sciencesconf.org/resource/page?id=1&forward-action=page&forward-controller=resource&lang=fr#:~:text=MS6%20%2D%20G%C3%A9om%C3%A9trie%20al%C3%A9atoire){:target="_blank" rel="noopener noreferrer"}
 
 ---
 
@@ -118,20 +118,20 @@ Contributed paper session at the
 
 14 August 2024
 
-[Conference website](https://www.bernoulli-ims-worldcongress2024.org/organized-contributed-paper-sessions#:~:text=Randomness%20on%20Trees%20and%20Random%20Trees){:target="_blank"}
+[Conference website](https://www.bernoulli-ims-worldcongress2024.org/organized-contributed-paper-sessions#:~:text=Randomness%20on%20Trees%20and%20Random%20Trees){:target="_blank" rel="noopener noreferrer"}
 
 ---
 
 #### The Many Facets of Statistical Field Theory
 {: .no_toc}
-Conference in honour of Sergio Caracciolo's 70th birthday. Co-organized with <a href="https://sites.google.com/view/the-many-facets-of-sft#:~:text=%2C%20Trieste%2C%20Italy-,Organizers,-Pasquale%20Calabrese%20(SISSA" target="_blank">several colleagues</a>
+Conference in honour of Sergio Caracciolo's 70th birthday. Co-organized with <a href="https://sites.google.com/view/the-many-facets-of-sft#:~:text=%2C%20Trieste%2C%20Italy-,Organizers,-Pasquale%20Calabrese%20(SISSA" target="_blank" rel="noopener noreferrer">several colleagues</a>
 
 📍 SISSA, Trieste, Italy
 
 17–19 October 2022
 
-**Links:** [Website](https://sites.google.com/view/the-many-facets-of-sft){:target="_blank"} ·
-[YouTube](https://www.youtube.com/channel/UCVnPxo6C_NPEHcDxGdzxzdw){:target="_blank"}
+**Links:** [Website](https://sites.google.com/view/the-many-facets-of-sft){:target="_blank" rel="noopener noreferrer"} ·
+[YouTube](https://www.youtube.com/channel/UCVnPxo6C_NPEHcDxGdzxzdw){:target="_blank" rel="noopener noreferrer"}
 
 ---
 

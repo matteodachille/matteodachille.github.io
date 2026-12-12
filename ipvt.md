@@ -57,14 +57,14 @@ Our Poissonian description of \\( \mathcal{C}_d\\) even allows one to easily 3D-
       Your browser does not support the video tag.
   </video><p style="font-style: italic;
   font-size:15px;
-    text-align: center;">3D printer courtesy: <a href="https://www.cirm-math.com/" target="_blank">library of CIRM, Marseille Luminy</a></p> </div>
+    text-align: center;">3D printer courtesy: <a href="https://www.cirm-math.com/" target="_blank" rel="noopener noreferrer">library of CIRM, Marseille Luminy</a></p> </div>
 
 
 
 
   <ins>Reference paper</ins>:
 
-  _Ideal Poisson-Voronoi tessellations on hyperbolic spaces_. Matteo D'Achille, Nicolas Curien, Nathanaël Enriquez, Russell Lyons and Meltem Ünel, 2023 <br/> The Annals of Probability (to appear). arXiv preprint: [2303.16831](https://arxiv.org/abs/2303.16831){:target="_blank"}
+  _Ideal Poisson-Voronoi tessellations on hyperbolic spaces_. Matteo D'Achille, Nicolas Curien, Nathanaël Enriquez, Russell Lyons and Meltem Ünel, 2023 <br/> The Annals of Probability (to appear). arXiv preprint: [2303.16831](https://arxiv.org/abs/2303.16831){:target="_blank" rel="noopener noreferrer"}
 
 
-For further images, videos and animations on this paper see Russ Lyons' dedicated gallery: [https://rdlyons.pages.iu.edu/ipvt.html](https://rdlyons.pages.iu.edu/ipvt.html){:target="_blank"}
+For further images, videos and animations on this paper see Russ Lyons' dedicated gallery: [https://rdlyons.pages.iu.edu/ipvt.html](https://rdlyons.pages.iu.edu/ipvt.html){:target="_blank" rel="noopener noreferrer"}

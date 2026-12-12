@@ -15,11 +15,11 @@ classnumber: 14
 
 <br/>
 
-Pour le matériel de cours voir : <br/> [https://arche.univ-lorraine.fr/course/view.php?id=89734](https://arche.univ-lorraine.fr/course/view.php?id=89734){:target="_blank"}
+Pour le matériel de cours voir : <br/> [https://arche.univ-lorraine.fr/course/view.php?id=89734](https://arche.univ-lorraine.fr/course/view.php?id=89734){:target="_blank" rel="noopener noreferrer"}
 
 <br/>
 
-<a style="color: red; font-weight: bold;">News</a> : [notes proposées pour l'examen partiel du 14/10/2026](/downloads/Notes-StatProba-M1Math26_27.pdf){:target="_blank"} <br/>
+<a style="color: red; font-weight: bold;">News</a> : [notes proposées pour l'examen partiel du 14/10/2026](/downloads/Notes-StatProba-M1Math26_27.pdf){:target="_blank" rel="noopener noreferrer"} <br/>
 
 <a style="color: red; font-weight: bold;">Consultation des copies</a> : **mercredi 9/12 à 14h** en face du bureau ARC - 005.
 

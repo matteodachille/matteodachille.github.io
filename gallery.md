@@ -20,7 +20,7 @@ Visuals from my past or current research.
       bottom: 0;
       right: 0;
       width: 100%;
-      height: 100%;" title="Jewel" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/77038e94cc5f4053a0d62f2d50316256/embed?autospin=1"> </iframe>  </div> <p style="font-style: italic; font-size:15px;text-align: center;" >Jewel - sample of \( \mathcal{C}_3 \) in the \( \text{IPVT} \) of \(\mathbb{H}_3 \), ball model (<a href="./ipvt" target="_blank">more</a>)</p></td>
+      height: 100%;" title="Jewel" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/77038e94cc5f4053a0d62f2d50316256/embed?autospin=1"> </iframe>  </div> <p style="font-style: italic; font-size:15px;text-align: center;" >Jewel - sample of \( \mathcal{C}_3 \) in the \( \text{IPVT} \) of \(\mathbb{H}_3 \), ball model (<a href="./ipvt" target="_blank" rel="noopener noreferrer">more</a>)</p></td>
 
         <td>
         <div class="sketchfab-embed-wrapper" style="position: relative;
@@ -36,7 +36,7 @@ Visuals from my past or current research.
         height: 100%;" title="Foam" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/d5a6b8aac322480eb8ead3efe18d9e74/embed"> </iframe></div>
           <p style="font-style: italic;
           font-size:15px;
-            text-align: center;">Foam - sample of \( \partial\mathcal{C}_3 \) in the \( \text{IPVT} \) of \(\mathbb{H}_3 \), UHS model (<a href="./ipvt" target="_blank">more</a>)</p>
+            text-align: center;">Foam - sample of \( \partial\mathcal{C}_3 \) in the \( \text{IPVT} \) of \(\mathbb{H}_3 \), UHS model (<a href="./ipvt" target="_blank" rel="noopener noreferrer">more</a>)</p>
         </td>
    </tr>
    <tr>
@@ -44,13 +44,13 @@ Visuals from my past or current research.
 
    <p style="font-style: italic;
    font-size:15px;
-     text-align: center;">Portrait of \( \mathcal{C}_2 \) in the \( \text{IPVT} \) of \(\mathbb{H}_2 \) in 36 samples, disk model (<a href="https://arxiv.org/abs/2303.16831" target="_blank">paper</a>)</p>
+     text-align: center;">Portrait of \( \mathcal{C}_2 \) in the \( \text{IPVT} \) of \(\mathbb{H}_2 \) in 36 samples, disk model (<a href="https://arxiv.org/abs/2303.16831" target="_blank" rel="noopener noreferrer">paper</a>)</p>
  </td>
    <td><img loading="lazy" src="./assets/causal.png" align="right" alt="4" width = 350px height = 290px>
 
    <p style="font-style: italic;
    font-size:15px;
-     text-align: center;">Slice of \(\text{Causal}(T)\), where \(T\) is a sample of a  <br/> 3/2-stable critical BGW tree conditioned to survive  <br/> forever (<a href="https://arxiv.org/abs/1710.03137" target="_blank">model</a>)</p>
+     text-align: center;">Slice of \(\text{Causal}(T)\), where \(T\) is a sample of a  <br/> 3/2-stable critical BGW tree conditioned to survive  <br/> forever (<a href="https://arxiv.org/abs/1710.03137" target="_blank" rel="noopener noreferrer">model</a>)</p>
  </td>
 
    </tr>
@@ -59,13 +59,13 @@ Visuals from my past or current research.
 
    <p style="font-style: italic;
    font-size:15px;
-     text-align: center;">Portion of a sample of \( \lambda {\bf SF}(\mathbb{Z}_2) \) <br/> for small \( \lambda \). Sampling: Wilson's algorithm <br/>  with uniform killing rate (<a href="https://arxiv.org/abs/2403.11740" target="_blank">model</a>)</p>
+     text-align: center;">Portion of a sample of \( \lambda {\bf SF}(\mathbb{Z}_2) \) <br/> for small \( \lambda \). Sampling: Wilson's algorithm <br/>  with uniform killing rate (<a href="https://arxiv.org/abs/2403.11740" target="_blank" rel="noopener noreferrer">model</a>)</p>
   </td>
 <td><img loading="lazy" src="./assets/lsfz3.png" align="right" alt="4" width = 350px height = 310px>
 
 <p style="font-style: italic;
 font-size:15px;
-  text-align: center;">Portion of a sample of \( \lambda {\bf SF}(\mathbb{Z}_3) \) <br/> for small \( \lambda \). Sampling: Wilson's algorithm <br/> with uniform killing rate (<a href="https://arxiv.org/abs/2403.11740" target="_blank">model</a>)</p>
+  text-align: center;">Portion of a sample of \( \lambda {\bf SF}(\mathbb{Z}_3) \) <br/> for small \( \lambda \). Sampling: Wilson's algorithm <br/> with uniform killing rate (<a href="https://arxiv.org/abs/2403.11740" target="_blank" rel="noopener noreferrer">model</a>)</p>
 </td>
 <!--<td><img loading="lazy" src="./assets/brownianloop-n8192.png" align="right" alt="4" width = 350px height = 310px>
 
@@ -81,13 +81,13 @@ font-size:15px;
 
       <p style="font-style: italic;
       font-size:15px;
-        text-align: center;">Optimal assignment on the 3/2-Cesàro fractal <br/>  (from my <a href="https://theses.hal.science/tel-03098672v1/document#page=202.15" target="_blank">PhD thesis</a>)</p>
+        text-align: center;">Optimal assignment on the 3/2-Cesàro fractal <br/>  (from my <a href="https://theses.hal.science/tel-03098672v1/document#page=202.15" target="_blank" rel="noopener noreferrer">PhD thesis</a>)</p>
   </td>
   <td><img loading="lazy" src="./assets/peano.png" align="right" alt="4" width = 350px height = 310px>
 
   <p style="font-style: italic;
   font-size:15px;
-    text-align: center;">Optimal assignment on the 3/2-Peano fractal <br/> (from my <a href="https://theses.hal.science/tel-03098672v1/document#page=202.15" target="_blank">PhD thesis</a>)</p>
+    text-align: center;">Optimal assignment on the 3/2-Peano fractal <br/> (from my <a href="https://theses.hal.science/tel-03098672v1/document#page=202.15" target="_blank" rel="noopener noreferrer">PhD thesis</a>)</p>
 </td>
   </tr>
    <tr>

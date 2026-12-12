@@ -25,8 +25,8 @@
   year: 2026
   npages: 52
   abstract: 'We provide necessary and sufficient conditions for convergence towards a unique IPVT on any proper pointed measured metric space. The conditions are that the volume function, when composed with \(\log\), is regularly varying and that the limit of the uniform probability measure on a large ball exists in the horocompactification.
-    As an application we prove convergence towards a unique IPVT for higher rank symmetric spaces, which solves an open problem of <a href="https://annals.math.princeton.edu/articles/22425" target="_blank">[FMW23]</a>.
-    Versions of this theorem are provided for graphs and edge-measured graphs, where a natural parameter \(\xi\) appears. We prove independence on \(\xi\) in a specific sense under mild assumptions, which answers an open problem of <a href="https://doi.org/10.1214/25-AOP1781" target="_blank">[DACELÜ23]</a>. As a main example, we show that the latter holds for the IPVT of Diestel-Leader graphs. We also focus on further properties of this example, in particular, that its IPVT cells are distinguishable, providing the first Cayley graph with this property.'
+    As an application we prove convergence towards a unique IPVT for higher rank symmetric spaces, which solves an open problem of <a href="https://annals.math.princeton.edu/articles/22425" target="_blank" rel="noopener noreferrer">[FMW23]</a>.
+    Versions of this theorem are provided for graphs and edge-measured graphs, where a natural parameter \(\xi\) appears. We prove independence on \(\xi\) in a specific sense under mild assumptions, which answers an open problem of <a href="https://doi.org/10.1214/25-AOP1781" target="_blank" rel="noopener noreferrer">[DACELÜ23]</a>. As a main example, we show that the latter holds for the IPVT of Diestel-Leader graphs. We also focus on further properties of this example, in particular, that its IPVT cells are distinguishable, providing the first Cayley graph with this property.'
   pdf: 'assets/convipvtdlpq.pdf'
   rg: 408236427
   arxivurl: "https://arxiv.org/abs/2606.30517"
@@ -74,7 +74,7 @@
   upcoming: True
   preprint: True
   published: False
-  arxivurl: "http://arxiv.org/abs/2511.23317"
+  arxivurl: "https://arxiv.org/abs/2511.23317"
   arxivcode: "2511.23317"
   year: 2025
   rg: 398135025
@@ -91,7 +91,7 @@
   published: True
   accepted: True
   accjourn: "Electron. Commun. Probab."
-  arxivurl: "http://arxiv.org/abs/2412.00822"
+  arxivurl: "https://arxiv.org/abs/2412.00822"
   arxivcode: "2412.00822"
   year: 2026
   rg: 386374116
@@ -113,7 +113,7 @@
   upcoming: True
   #preprint: True
   published: True
-  arxivurl: "http://arxiv.org/abs/2504.14080"
+  arxivurl: "https://arxiv.org/abs/2504.14080"
   arxivcode: "2504.14080"
   year: 2026
   rg: 390990696
@@ -135,7 +135,7 @@
   upcoming: True
   preprint: False
   published: True
-  arxivurl: "http://arxiv.org/abs/2504.19553"
+  arxivurl: "https://arxiv.org/abs/2504.19553"
   arxivcode: "2504.19553"
   year: 2025
   rg: 391247716
@@ -158,7 +158,7 @@
   upcoming: True
   preprint: False
   published: True
-  arxivurl: "http://arxiv.org/abs/2403.11740"
+  arxivurl: "https://arxiv.org/abs/2403.11740"
   arxivcode: "2403.11740"
   year: 2026
   submitted: False

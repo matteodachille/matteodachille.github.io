@@ -17,7 +17,7 @@ classnumber: 10
 #### Programme (très) synthétique
 
 
-Pour le materiel de cours ainsi que les annonces communs voir la page ARCHE : [https://arche.univ-lorraine.fr/course/view.php?id=78317](https://arche.univ-lorraine.fr/course/view.php?id=78317){:target="_blank"}
+Pour le materiel de cours ainsi que les annonces communs voir la page ARCHE : [https://arche.univ-lorraine.fr/course/view.php?id=78317](https://arche.univ-lorraine.fr/course/view.php?id=78317){:target="_blank" rel="noopener noreferrer"}
 
 
 1. Rappels et compléments : ensembles dénombrables, familles sommables, dénombrement.

@@ -6,7 +6,7 @@ categories: Problems
 tags: ERAP Hypergeometric&nbsp;functions
 ---
 
-During a recent talk of mine for [ALEA Days 2021](http://gt-alea.math.cnrs.fr/alea2021/) (see [here](/assets/ALEA2021_MZSVs_ERAP_final.pdf) for slides), Nathanaël Enriquez asked in which generality one can hope to obtain _nice_ and _exact_ formulas for the expected ground state energy in the one dimensional ERAP in the convex regime for \\(n\\), \\(\sim U(0,1)\\) blue and red points.
+During a recent talk of mine for [ALEA Days 2021](https://gt-alea.math.cnrs.fr/alea2021/) (see [here](/assets/ALEA2021_MZSVs_ERAP_final.pdf) for slides), Nathanaël Enriquez asked in which generality one can hope to obtain _nice_ and _exact_ formulas for the expected ground state energy in the one dimensional ERAP in the convex regime for \\(n\\), \\(\sim U(0,1)\\) blue and red points.
 
 Here, _exact_ means valid at any fixed \\(n\\), and _nice_ means that the formula can be written without the explicit use of hypergeometric functions. This question started a discussion involving also Andrea Sportiello. A general argument in this direction can be made based on a connection with generalized Selberg integrals discovered by _Caracciolo et al._ (see [here](https://iopscience.iop.org/article/10.1088/1742-5468/ab11d7)). In that paper, the authors have shown that the \\(k\\)-th edge contributes to the total energy through the possibly intimidating expression (see [here](https://iopscience.iop.org/article/10.1088/1742-5468/ab11d7), eq. 2.4)
 \\[

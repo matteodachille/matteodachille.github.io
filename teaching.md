@@ -12,7 +12,7 @@ order: 5
 
 {: style="text-align: justify" }
 <!--
-I currently teach for the [Laboratoire d’analyse et de mathématiques appliquées (LAMA)](https://lama.u-pem.fr/){:target="\_blank"} of the université Paris-Est Créteil.
+I currently teach for the [Laboratoire d’analyse et de mathématiques appliquées (LAMA)](https://lama.u-pem.fr/){:target="_blank" rel="noopener noreferrer"} of the université Paris-Est Créteil.
 -->
 
 
@@ -23,10 +23,10 @@ _29.07.24 - 04.08.24_ &nbsp; *An invitation to random assignment problems*  &nbs
 
 AESIM-CIMPA Summer School "Probability with / on random graphs:
 trees, networks, dimers, assignments", Nesin Mathematics Village, Turkey<br/>
-[**School webpage**](https://sites.google.com/view/probabilityinturkey/main){:target="_blank"}
+[**School webpage**](https://sites.google.com/view/probabilityinturkey/main){:target="_blank" rel="noopener noreferrer"}
 {: style="font-size: 15px; margin-left: 170px;" }
 
-Exercise sessions: [1]({{  site.baseurl }}assets/TD1-Nesin24.pdf){:target="_blank"}, [2]({{  site.baseurl }}assets/TD2-Nesin24.pdf){:target="_blank"}, [3]({{  site.baseurl }}assets/TD3-Nesin24.pdf){:target="_blank"}, [4]({{  site.baseurl }}assets/TD4-Nesin24.pdf){:target="_blank"}
+Exercise sessions: [1]({{  site.baseurl }}assets/TD1-Nesin24.pdf){:target="_blank" rel="noopener noreferrer"}, [2]({{  site.baseurl }}assets/TD2-Nesin24.pdf){:target="_blank" rel="noopener noreferrer"}, [3]({{  site.baseurl }}assets/TD3-Nesin24.pdf){:target="_blank" rel="noopener noreferrer"}, [4]({{  site.baseurl }}assets/TD4-Nesin24.pdf){:target="_blank" rel="noopener noreferrer"}
 {: style="font-size: 18px; margin-left: 170px;" }
 
 ###  Regular Classes

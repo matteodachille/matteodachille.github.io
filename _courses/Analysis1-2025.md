@@ -16,7 +16,7 @@ groupnumber : 1
 
 <br/>
 
-<a style="color: red; font-weight: bold;">News</a> : [Notes de l'interro du 15/10/25 + partiel du 15/11/25 + examen du 16/01/26](/downloads/Notes-Analyse1-L1Math25_26.pdf){:target="_blank"} <br/>
+<a style="color: red; font-weight: bold;">News</a> : [Notes de l'interro du 15/10/25 + partiel du 15/11/25 + examen du 16/01/26](/downloads/Notes-Analyse1-L1Math25_26.pdf){:target="_blank" rel="noopener noreferrer"} <br/>
 
 
 
@@ -28,7 +28,7 @@ Prendre rendez-vous par e-mail.
 
 <br/>
 <br/>
-Pour le matériel de cours ainsi que les annonces communes voir : <br/> [https://arche.univ-lorraine.fr/course/view.php?id=81800](https://arche.univ-lorraine.fr/course/view.php?id=81800){:target="_blank"}
+Pour le matériel de cours ainsi que les annonces communes voir : <br/> [https://arche.univ-lorraine.fr/course/view.php?id=81800](https://arche.univ-lorraine.fr/course/view.php?id=81800){:target="_blank" rel="noopener noreferrer"}
 
 ### Programme (très) synthétique
 
@@ -46,7 +46,7 @@ Pour le matériel de cours ainsi que les annonces communes voir : <br/> [https:/
 |:---: | :---: | :---: | ------- | ------- |
 | 1 | 8.09 <br/>8h00-10h00      | BN2-001|<u>Cours</u> : sous-ensembles de $$\mathbb{R}$$ et règles de calcul, fonctions réelles, applications, domaine de définition, image, exemples. Rappel résolution des équations de degré 2 <br/><u>TD</u> : Fiche TD 1, Ex 1.1 : 1-2-3-4-5-7-8-9-10-11; Ex 1.2 : 1  | |
 | 2 | 9.09 <br/> 13h30-15h30   | BN3-001 |   <u>Cours</u> : Monotonie, parité et périodicité, symétrie par rapport à un axe vertical <br/><u>TD</u> : Fiche TD 1, Ex. 1.2 : 2, 3, 4 (avec interprétation géométrique), 5, 6 (deux méthodes), 7, 8   | &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
-| 3 | 15.09 <br/> 8h00-10h00   | BN2-001 |   <u>Cours</u> : Application symétrique par rapport à un point, translaté de la courbe représentative d'une application  <br/><u>TD</u> : Fiche TD 1, Ex. 1.2 : 9, 10, 11. Ex. 1.3 : 1, 2, 3, 4, 5 (avec interprétation géométrique). Ex. 1.4  | [L'alphabet grec](https://fr.wikipedia.org/wiki/Alphabet_grec#:~:text=grec%20ancien.-,Graphies%20courantes,-%5Bmodifier%20%7C){:target="_blank"} |
+| 3 | 15.09 <br/> 8h00-10h00   | BN2-001 |   <u>Cours</u> : Application symétrique par rapport à un point, translaté de la courbe représentative d'une application  <br/><u>TD</u> : Fiche TD 1, Ex. 1.2 : 9, 10, 11. Ex. 1.3 : 1, 2, 3, 4, 5 (avec interprétation géométrique). Ex. 1.4  | [L'alphabet grec](https://fr.wikipedia.org/wiki/Alphabet_grec#:~:text=grec%20ancien.-,Graphies%20courantes,-%5Bmodifier%20%7C){:target="_blank" rel="noopener noreferrer"} |
 | 4 | 16.09 <br/> 13h30-15h30   | BN3-001 |   <u>Cours</u> :  Continuité, dérivabilité, variations d'une application, équation de la tangente à $$\mathcal{C}_f $$, asymptotes horizontales, verticales, obliques, exemples<br/><u>TD</u> Fiche TD 1, Ex. 1.5  | |
 | 5 | 22.09 <br/> 8h00-10h00   | BN2-001 |   <u>Cours</u> : Applications usuelles : valeur absolue, partie entière et ses propriétés (avec dessin), partie fractionnaire (avec dessin), puissances, racine n-ème. Application composée et sa dérivée (avec exemple), logarithme népérien. <br/><u>TD</u> : Fiche TD 2, Ex. 2-1, Ex. 2-2: 1 | |
 | 6 | 23.09 <br/> 13h30-15h30   | BN3-001 |   <u>Cours</u> : application réciproque, f. exponentielle et ses propriétés, f. puissance et ses propriétés, ln vs puissance, exp vs puissance, f. circulaires <br/><u>TD</u> : Fiche TD 2, Ex. 2-1, Ex. 2-2 : 4, 7  | |
@@ -55,7 +55,7 @@ Pour le matériel de cours ainsi que les annonces communes voir : <br/> [https:/
 | 9 | 6.10 <br/> 8h00-10h00   | BN2-001 |   <u>Cours</u> : pas de cours <br/><u>TD</u> : Fiche TD 2, Ex. 2-6 : 1 (avec dessin), 2 (DM : asymptote oblique?), 3. Ex. 2-7 : 1 (avec dessin), 2. Ex. 2-9 : 3 (avec discussion des ensembles de départ et d'arrivée). Ex. 2-11 : 1, 2, 3 (avec dessin). Ex. 2-12 : 1. | |
 | 10 | 7.10 <br/> 13h30-15h30   | BN3-001 |   <u>Cours</u> : arsinh et ses propriétés, arcosh et ses propriétés, artanh et ses propriétés. <br/><u>TD</u> : Fiche TD 2, Ex. 2-9 : 4. Ex. 2-12 : 2, 3, 4, 5, 6. Ex. 2-13 : 1 (avec dessin), 2, 3 (avec dessin), 4.   | |
 | 11 | 13.10 <br/> 8h00-10h00   | BN2-001 |   <u>Cours</u> : dessins de arsinh, arcosh, artanh. Définition de primitive d'une fonction, exemple, propriétés, changement de variable (avec exemple), intégration par parties (avec deux exemples), primitives se ramenant à $$\int^x P(t)e^{at}dt $$ avec exemple, primitive de la forme $$\int^x P(t)e^{\alpha t} \cos{(\beta t)}dt $$ avec preuve et exemple. Primitive d'une fraction rationnelle (avec deux exemples). <br/><u>TD</u> : pas de TD | |
-| 12 | 15.10 <br/> 10h15-12h15   | BRJ-008 |   <u>Cours</u> : pas de cours. <br/><u>TD</u> : Séance interactive de réponse aux questions, étude de deux fonctions, puis interro de 11h15 à 12h15. | [Sujet](https://arche.univ-lorraine.fr/pluginfile.php/4784402/mod_resource/content/1/interro_1_groupe1_15_10_2025.pdf){:target="_blank"} et [correction détaillée](https://arche.univ-lorraine.fr/pluginfile.php/4784408/mod_resource/content/1/correction.pdf){:target="_blank"} |
+| 12 | 15.10 <br/> 10h15-12h15   | BRJ-008 |   <u>Cours</u> : pas de cours. <br/><u>TD</u> : Séance interactive de réponse aux questions, étude de deux fonctions, puis interro de 11h15 à 12h15. | [Sujet](https://arche.univ-lorraine.fr/pluginfile.php/4784402/mod_resource/content/1/interro_1_groupe1_15_10_2025.pdf){:target="_blank" rel="noopener noreferrer"} et [correction détaillée](https://arche.univ-lorraine.fr/pluginfile.php/4784408/mod_resource/content/1/correction.pdf){:target="_blank" rel="noopener noreferrer"} |
 | 13 | 20.10 <br/> 8h00-10h00   | BN2-001 |   <u>Cours</u> : Précisions sur une primitive quelconque, crochet. <br/><u>TD</u> : Corrigé de l'interro du 15.10 (+DM). Fiche TD 3, Ex. 3-1 : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. | |
 | 14 | 21.10 <br/> 13h30-15h30   | BN3-001 |   <u>Cours</u> : pas de cours. <br/><u>TD</u> : Corrigé du DM, Fiche TD 3, Ex. 3-2, Ex. 3-3, Ex. 3-6 : 1, 2, 3, 4, 5. | |
 15 | 3.11 <br/> 8h00-10h00   | BN2-011 |   <u>Cours</u> : Rappel sur les primitives d'une fonction rationnelle, primitives des éléments simples. Formule d'Euler <br/><u>TD</u> : Fiche TD 3, Ex. 3-6 : 6, Ex. 3-4 : 3, 4, Ex. 3-5, Ex. 3-7, Ex. 3-10 : 1 (début) | |

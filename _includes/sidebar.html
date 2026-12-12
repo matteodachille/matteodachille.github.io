@@ -52,7 +52,7 @@
       <p style="font-size:0.75rem;">Preprints in repositories: </p>
 
       {% if site.arxiv %}
-         <a href="https://arxiv.org/a/{{ site.arxiv }}" target="_blank">
+         <a href="https://arxiv.org/a/{{ site.arxiv }}" target="_blank" rel="noopener noreferrer">
            <span class="fa-stack fa-lg">
              <i class="ai ai-arxiv ai-align-center-1x"></i>
            </span>
@@ -60,7 +60,7 @@
        {% endif %}
 
        {% if site.hal %}
-          <a href="https://hal.archives-ouvertes.fr/search/index/?q=matteo+d%27achille&level0_domain_s=math+OR+phys+OR+stat" target="_blank">
+          <a href="https://hal.archives-ouvertes.fr/search/index/?q=matteo+d%27achille&level0_domain_s=math+OR+phys+OR+stat" target="_blank" rel="noopener noreferrer">
             <span class="fa-stack fa-lg">
               <i class="ai ai-hal ai-align-center-1x"></i>
             </span>
@@ -69,7 +69,7 @@
 
 
         {% if site.researchgate %}
-             <a href="https://www.researchgate.net/profile/{{ site.researchgate }}" target="_blank">
+             <a href="https://www.researchgate.net/profile/{{ site.researchgate }}" target="_blank" rel="noopener noreferrer">
                <span class="fa-stack fa-lg">
                  <i class="ai ai-researchgate ai-align-center-1x"></i>
                </span>
@@ -78,7 +78,7 @@
 
 
      	{% if site.academia %}
-             <a href="https://unimi.academia.edu/{{ site.academia }}" target="_blank">
+             <a href="https://unimi.academia.edu/{{ site.academia }}" target="_blank" rel="noopener noreferrer">
                <span class="fa-stack fa-lg">
                  <i class="ai ai-academia ai-align-center-1x"></i>
                </span>
@@ -90,14 +90,14 @@
       <p style="font-size:0.75rem;">Profiles, IDs & contacts: </p>
 		  <!--span>To get in touch use</span-->
 	  <!--{% if site.twitter %}
-        <a href="https://twitter.com/{{ site.twitter }}" target="_blank">
+        <a href="https://twitter.com/{{ site.twitter }}" target="_blank" rel="noopener noreferrer">
           <span class="fa-stack fa-lg">
             <i class="fa fa-twitter fa-align-center-1x"></i>
           </span>
         </a>
       {% endif %}
       {% if site.github %}
-        <a href="https://github.com/{{ site.github }}" target="_blank">
+        <a href="https://github.com/{{ site.github }}" target="_blank" rel="noopener noreferrer">
           <span class="fa-stack fa-lg">
             <i class="fa fa-github fa-align-center-1x"></i>
           </span>
@@ -105,7 +105,7 @@
       {% endif %}-->
 
          {% if site.email %}
-        <a href="mailto: {{ site.email }}" target="_blank">
+        <a href="mailto: {{ site.email }}" target="_blank" rel="noopener noreferrer">
           <span class="fa-stack fa-lg">
             <i class="fa fa-envelope fa-align-center-1x"></i>
           </span>
@@ -113,14 +113,14 @@
       {% endif %}
 
 
-        <a href="https://scholar.google.it/citations?user=cGOADLcAAAAJ" target="_blank">
+        <a href="https://scholar.google.it/citations?user=cGOADLcAAAAJ" target="_blank" rel="noopener noreferrer">
           <span class="fa-stack fa-lg">
             <i class="ai ai-google-scholar ai-align-center-1x"></i>
           </span>
         </a>
 
         {% if site.orcid %}
-             <a href="https://orcid.org/{{ site.orcid }}" target="_blank">
+             <a href="https://orcid.org/{{ site.orcid }}" target="_blank" rel="noopener noreferrer">
                <span class="fa-stack fa-lg">
                  <i class="ai ai-orcid ai-align-center-1x"></i>
                </span>
@@ -128,7 +128,7 @@
            {% endif %}
 
            {% if site.rid %}
-                <a href="https://publons.com/researcher/{{ site.rid }}" target="_blank">
+                <a href="https://publons.com/researcher/{{ site.rid }}" target="_blank" rel="noopener noreferrer">
                   <span class="fa-stack fa-lg">
                     <i class="ai ai-publons ai-align-center-1x"></i>
                   </span>
@@ -138,7 +138,7 @@
 
 
   {% if site.linkedin %}
-         <a href="https://linkedin.com/in/{{ site.linkedin }}" target="_blank">
+         <a href="https://linkedin.com/in/{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">
            <span class="fa-stack fa-lg">
              <i class="fa fa-linkedin fa-align-center-1x"></i>
            </span>
@@ -146,7 +146,7 @@
        {% endif %}
 
      {% if site.mendeley %}
-        <a href="https://www.mendeley.com/profiles/{{ site.mendeley }}" target="_blank">
+        <a href="https://www.mendeley.com/profiles/{{ site.mendeley }}" target="_blank" rel="noopener noreferrer">
           <span class="fa-stack fa-lg">
             <i class="ai ai-mendeley ai-align-center-1x"></i>
           </span>
@@ -154,7 +154,7 @@
       {% endif %}
 
        {% if site.twitter %}
-          <a href="https://twitter.com/{{ site.twitter }}" target="_blank">
+          <a href="https://twitter.com/{{ site.twitter }}" target="_blank" rel="noopener noreferrer">
             <span class="fa-stack fa-lg">
               <i class="fa fa-twitter fa-align-center-1x"></i>
             </span>
@@ -163,7 +163,7 @@
 
 
         {% if site.instagram %}
-           <a href="https://www.instagram.com/{{ site.instagram }}" target="_blank">
+           <a href="https://www.instagram.com/{{ site.instagram }}" target="_blank" rel="noopener noreferrer">
              <span class="fa-stack fa-lg">
                <i class="fa fa-instagram fa-align-center-1x"></i>
              </span>
@@ -174,6 +174,7 @@
   <footer class="sidebar-footer">
     <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px;">
       <span>Updated: <span style="color:#fff;">{{ site.time | date: '%B %Y' }}</span></span>
+      {% if site.google_analytics %}<a href="#" onclick="consentSettings();return false;" style="font-size:.75rem;">Analytics settings</a>{% endif %}
       <span style="display:flex; align-items:center; gap:4px;">
         <span>Views (today/total) :</span>
         <a href="https://matteodachille.github.io/" aria-label="Visit the homepage">

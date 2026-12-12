@@ -16,7 +16,7 @@ groupnumber : 1
 
 <br/>
 
-<a style="color: red; font-weight: bold;">News</a> : [notes de l'interro du 5/10/26](/downloads/Notes-Analyse1-L1Math26_27.pdf){:target="_blank"} <br/>
+<a style="color: red; font-weight: bold;">News</a> : [notes de l'interro du 5/10/26](/downloads/Notes-Analyse1-L1Math26_27.pdf){:target="_blank" rel="noopener noreferrer"} <br/>
 
 
 <!-- Calendly link widget begin
@@ -37,7 +37,7 @@ groupnumber : 1
 4. Équations différentielles linéaires
 
 
-Pour le materiel de cours ainsi que les annonces communs voir : <br/> [https://arche.univ-lorraine.fr/course/view.php?id=89136](https://arche.univ-lorraine.fr/course/view.php?id=89136){:target="_blank"}
+Pour le materiel de cours ainsi que les annonces communs voir : <br/> [https://arche.univ-lorraine.fr/course/view.php?id=89136](https://arche.univ-lorraine.fr/course/view.php?id=89136){:target="_blank" rel="noopener noreferrer"}
 
 
 ### Tableau de bord

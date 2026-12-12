@@ -1,9 +1,42 @@
 {% if site.google_analytics %}
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+{% comment %}
+  Opt-in analytics: Google Analytics is loaded ONLY after the visitor accepts.
+  The choice is stored in localStorage ("ga-consent" = "yes" | "no").
+  A link with id="consent-settings" (optional) lets visitors change their mind.
+{% endcomment %}
+<style>
+#consent{position:fixed;left:0;right:0;bottom:0;z-index:99;display:none;padding:.6rem 1rem;background:#202020;color:#eee;font:14px/1.4 sans-serif;text-align:center}
+#consent button{margin:0 .3rem;padding:.2rem .8rem;border:1px solid #888;border-radius:3px;background:none;color:inherit;font:inherit;cursor:pointer}
+#consent button.y{background:#eee;color:#202020}
+</style>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', '{{ site.google_analytics }}');
+(function(){
+  var K='ga-consent', ID='{{ site.google_analytics }}', d=document;
+  function load(){
+    window.dataLayer=window.dataLayer||[];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js',new Date()); gtag('config',ID,{anonymize_ip:true});
+    var s=d.createElement('script'); s.async=1;
+    s.src='https://www.googletagmanager.com/gtag/js?id='+ID; d.head.appendChild(s);
+  }
+  function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+  function set(v){try{localStorage.setItem(K,v)}catch(e){}}
+  function show(){
+    var b=d.getElementById('consent'); if(b){b.style.display='block';return;}
+    b=d.createElement('div'); b.id='consent';
+    b.innerHTML='This site would like to use Google Analytics to count visits. <button class="y">Accept</button><button class="n">Decline</button>';
+    b.onclick=function(e){
+      var c=e.target.className; if(c!=='y'&&c!=='n')return;
+      set(c==='y'?'yes':'no'); b.style.display='none';
+      if(c==='y')load(); else if(window.dataLayer){ location.reload(); }
+    };
+    d.body.appendChild(b); b.style.display='block';
+  }
+  if(get()==='yes') load();
+  window.consentSettings=function(){set('');show();};
+  d.addEventListener('DOMContentLoaded',function(){
+    if(get()!=='yes'&&get()!=='no') show();
+  });
+})();
 </script>
 {% endif %}
