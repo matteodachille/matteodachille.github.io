@@ -174,7 +174,6 @@
   <footer class="sidebar-footer">
     <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px;">
       <span>Updated: <span style="color:#fff;">{{ site.time | date: '%B %Y' }}</span></span>
-      {% if site.google_analytics %}<a href="#" onclick="consentSettings();return false;" style="font-size:.75rem;">Analytics settings</a>{% endif %}
       <span style="display:flex; align-items:center; gap:4px;">
         <span>Views (today/total) :</span>
         <a href="https://matteodachille.github.io/" aria-label="Visit the homepage">
@@ -186,6 +185,7 @@
         </a>
       </span>
     </div>
+    {% if site.google_analytics %}<div style="margin-top:4px; text-align:left;"><a href="#" onclick="consentSettings();return false;" style="font-size:.65rem;">Analytics settings</a></div>{% endif %}
   </footer>
 
 
