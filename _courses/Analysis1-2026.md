@@ -68,4 +68,6 @@ Pour le materiel de cours ainsi que les annonces communs voir : <br/> [https://a
 | 22 | 7.12  |  <u>TD</u> : Fiche TD 4, Ex 4-1: 1-2-3-4-5-6, Ex 4-2: 1-2-3 |
 | 23 | 8.12  |  <u>TD</u> : Fiche TD 4, Ex 4-3: 1-2-3, Ex 4-4: 1 <u>Cours</u> : équations différentielles linéaires du second ordre à coefficients constants. Solution de l'équation homogène associée. |
 | 24 | 9.12  |  <u>Cours</u> : Recherche de la solution particulière : second membre de la forme $$Q(x)e^{\alpha x}\cos{\beta x}$$ ou $$Q(x)e^{\alpha x}\sin{\beta x}$$, avec $$Q(x)$$ un polynôme. Deux exemples. <u>TD</u> : Fiche TD 4, Ex 4-4: 2 , Ex 4-6: 1 |
-| 25 | 11.12 |  <u>TD</u> : |
+| 25 | 11.12 |  <u>TD</u> : Fiche TD 4, Ex 4-6 : 2-3, Ex 4-7 : 1-2-3, Ex 4-8 : 1-2-3 |
+| 26 | 14.12 |  Correction intégrale du partiel du 21 novembre 2026 |
+| 27 | 15.12 |  <u>TD</u> : |
