@@ -16,7 +16,7 @@ groupnumber : 1
 
 <br/>
 
-<a style="color: red; font-weight: bold;">News</a> : [notes de l'interro du 5/10/26](/downloads/Notes-Analyse1-L1Math26_27.pdf){:target="_blank" rel="noopener noreferrer"} <br/>
+<a style="color: red; font-weight: bold;">News</a> : [notes de l'interro du 5/10/26 et du partiel du 21/11/2026](/downloads/Notes-Analyse1-L1Math26_27.pdf){:target="_blank" rel="noopener noreferrer"} <br/>
 
 
 <!-- Calendly link widget begin
@@ -70,4 +70,4 @@ Pour le materiel de cours ainsi que les annonces communs voir : <br/> [https://a
 | 24 | 9.12  |  <u>Cours</u> : Recherche de la solution particulière : second membre de la forme $$Q(x)e^{\alpha x}\cos{\beta x}$$ ou $$Q(x)e^{\alpha x}\sin{\beta x}$$, avec $$Q(x)$$ un polynôme. Deux exemples. <u>TD</u> : Fiche TD 4, Ex 4-4: 2 , Ex 4-6: 1 |
 | 25 | 11.12 |  <u>TD</u> : Fiche TD 4, Ex 4-6 : 2-3, Ex 4-7 : 1-2-3, Ex 4-8 : 1-2-3 |
 | 26 | 14.12 |  Correction intégrale du partiel du 21 novembre 2026 |
-| 27 | 15.12 |  <u>TD</u> : |
+| 27 | 15.12 |  <u>TD</u> : Fiched TD 4, Ex 4-9 : 1-2-3, Ex 4-5 : 2-3, Ex 4-10 |
