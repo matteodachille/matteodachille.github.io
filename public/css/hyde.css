@@ -674,3 +674,28 @@ a.sidebar-nav-item:focus {
 .organization .links{
     margin-top:0.5em;
 }
+
+.teaching-year-group + .teaching-year-group {
+  margin-top: 1.5rem;
+}
+
+.teaching-year-heading {
+  margin: 0 0 .3rem;
+}
+
+.teaching-course-list {
+  list-style: none;
+  margin: 0 0 0 1.25rem;
+  padding: 0;
+}
+
+.teaching-course {
+  border-left: 3px solid #0072b2;
+  padding: .5rem 0 .5rem .6rem;
+  border-bottom: 1px solid #eee;
+}
+
+.teaching-course-details {
+  color: #666;
+  font-size: .9em;
+}

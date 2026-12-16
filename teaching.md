@@ -31,24 +31,28 @@ Exercise sessions: [1]({{  site.baseurl }}assets/TD1-Nesin24.pdf){:target="_blan
 
 ###  Regular Classes
 
-Total teaching experience: roughly {{ i }}h eqTD
+Total teaching experience: roughly {{ i }} heqTD
 
-How to read the following list, from left to right: <br/>
-academic year  <a href="#"><b>Class Title</b></a> - level, institution, total teaching load in eqTD hours
-{: style="font-size: 15.3px" }
+Classes are grouped by academic year; each course shows its level, institution, eqTD hours and my role in it.
+{: style="font-size: .9em" }
 
 <!--
 Click on class name for details (beware, possibly in French!).
 -->
-<ul style="list-style: none;
-   margin-left: 10;
-   padding-left: 1em;
-   text-indent: -2.2em;">
-  {% assign sorted = site.courses | sort: 'classnumber' | reverse %}
-  {% for course in sorted %}
-    <li style="margin-left: -40px;">
-      {{course.year}} &nbsp; <a href="{{ course.url }}"><b>{{ course.title }}</b></a>
-      - {{ course.level }}, {{ course.etab}}{% if course.hours %}, {{ course.hours}}h {% endif %}
-    </li>
+{% assign sorted = site.courses | sort: 'classnumber' | reverse %}
+{% assign grouped_courses = sorted | group_by: 'year' %}
+{% for year_group in grouped_courses %}
+  <section class="teaching-year-group">
+    <h4 class="teaching-year-heading">{{ year_group.name }}</h4>
+    <ul class="teaching-course-list">
+      {% for course in year_group.items %}
+      <li class="teaching-course">
+        <a href="{{ course.url }}"><b>{{ course.title }}</b></a>
+        <div class="teaching-course-details">
+          {{ course.level }} &middot; {{ course.etab }}{% if course.hours %} &middot; {{ course.hours }}&nbsp;h{% endif %}{% if course.role %} &middot; {{ course.role }}{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
   {% endfor %}
-</ul>
