@@ -14,14 +14,9 @@ classnumber: 15
 #groupnumber : 1
 ---
 
-
 <br/>
-<a style="color: red; font-weight: bold;">News</a> : [Sujet d'un examen précédent pour se préparer à l'examen final du 8.12](https://filesender.renater.fr/?s=download&token=81919765-5bca-450f-9abb-55fb67f873db){:target="_blank" rel="noopener noreferrer"}
 
-[Un autre sujet](https://filesender.renater.fr/?s=download&token=38ffddfa-3d2b-4b85-8913-50495f11f70e){:target="_blank" rel="noopener noreferrer"}
-
-Indices mot de passe : 1) I->! et 2) ajouter 26 à la fin
-{: style="font-size: 14px" }
+<a style="color: red; font-weight: bold;">News</a> : [notes proposées pour l'examen terminal du 8/12/2026](/downloads/Notes-GeoStat-M2PSA26_27.pdf){:target="_blank" rel="noopener noreferrer"} <br/>
 
 
 ### Tableau de bord
