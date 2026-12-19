@@ -3,7 +3,7 @@ layout: course
 title: Analyse 1
 year: 	26/27
 semester: S1
-#hours: 70
+hours: 70
 lang: French
 role: EI
 nostudents:
