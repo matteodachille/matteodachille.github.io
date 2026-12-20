@@ -25,7 +25,7 @@
   function show(){
     var b=d.getElementById('consent'); if(b){b.style.display='flex';return;}
     b=d.createElement('div'); b.id='consent';
-    b.innerHTML='<span aria-hidden="true">&#127850;</span> Allow Google Analytics to count visits? <button class="y">Accept</button><button class="n">Decline</button>';
+    b.innerHTML='<span aria-hidden="true">&#127850;</span> Page views are counted anonymously. Also allow Google Analytics? <button class="y">Accept</button><button class="n">Decline</button>';
     b.onclick=function(e){
       var c=e.target.className; if(c!=='y'&&c!=='n')return;
       set(c==='y'?'yes':'no'); b.style.display='none';
