@@ -6,11 +6,95 @@
   <body class="theme-base-iecl">
 
     {% include sidebar.html %}
+    <button class="mobile-menu-backdrop" type="button" aria-label="Close navigation menu" tabindex="-1" hidden></button>
+    <header class="mobile-header">
+      <button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="mobile-menu-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <a class="mobile-brand" href="{{ site.baseurl }}">{{ site.title }}</a>
+    </header>
 
-    <div class="content container">
+    <main id="main-content" class="content container">
       {{ content }}
-    </div>
+    </main>
 
+    <script>
+      (() => {
+        const sidebar = document.getElementById("site-sidebar");
+        const main = document.getElementById("main-content");
+        const toggle = document.querySelector(".mobile-header .mobile-menu-toggle");
+        const backdrop = document.querySelector(".mobile-menu-backdrop");
+        const mobile = window.matchMedia("(max-width: 47.99em)");
+        const focusableSelector = "a[href], button:not([disabled])";
+        let isOpen = false;
+
+        function setOpen(open, restoreFocus = false) {
+          isOpen = mobile.matches && open;
+          sidebar.classList.toggle("is-open", isOpen);
+          sidebar.toggleAttribute("inert", mobile.matches && !isOpen);
+          if (isOpen) {
+            sidebar.setAttribute("role", "dialog");
+            sidebar.setAttribute("aria-modal", "true");
+          } else {
+            sidebar.removeAttribute("role");
+            sidebar.removeAttribute("aria-modal");
+          }
+          if (mobile.matches && !isOpen) {
+            sidebar.setAttribute("aria-hidden", "true");
+          } else {
+            sidebar.removeAttribute("aria-hidden");
+          }
+          main.toggleAttribute("inert", isOpen);
+          backdrop.hidden = !isOpen;
+          document.body.classList.toggle("mobile-menu-open", isOpen);
+
+          toggle.setAttribute("aria-expanded", String(isOpen));
+          toggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+
+          if (isOpen) {
+            sidebar.querySelector(focusableSelector)?.focus();
+          } else if (restoreFocus && mobile.matches) {
+            toggle.focus();
+          }
+        }
+
+        toggle.addEventListener("click", () => setOpen(!isOpen));
+        backdrop.addEventListener("click", () => setOpen(false, true));
+        sidebar.addEventListener("click", (event) => {
+          if (event.target.closest("a")) {
+            setOpen(false);
+          }
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (!isOpen) return;
+
+          if (event.key === "Escape") {
+            event.preventDefault();
+            setOpen(false, true);
+            return;
+          }
+
+          if (event.key !== "Tab") return;
+          const focusable = [...sidebar.querySelectorAll(focusableSelector)];
+          const first = focusable[0];
+          const last = focusable[focusable.length - 1];
+
+          if (!first || !last) return;
+          if (event.shiftKey && (document.activeElement === first || document.activeElement === toggle)) {
+            event.preventDefault();
+            (document.activeElement === toggle ? last : toggle).focus();
+          } else if (!event.shiftKey && document.activeElement === toggle) {
+            event.preventDefault();
+            first.focus();
+          }
+        });
+
+        mobile.addEventListener("change", () => setOpen(false));
+        setOpen(false);
+      })();
+    </script>
   </body>
 
 </html>
