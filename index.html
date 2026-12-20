@@ -17,34 +17,70 @@ show: hyde
 <style>
   .about-photo {
     float: right;
+    width: min(36%, 260px);
+    min-width: 180px;
+    height: auto;
     margin: 5px 25px 15px;
     text-align: center;
     border: 0;
     border-radius: 0;
   }
 
+  .about-photo img {
+    display: block;
+    width: 100%;
+    max-height: none;
+    height: auto;
+    border-radius: 1%;
+  }
+
+  .about-photo figcaption {
+    font-size: .45em;
+    margin-top: -18px;
+    color: #888;
+    float: right;
+  }
+
   @media (max-width: 700px) {
     .about-photo {
       float: none;
+      width: 100%;
+      min-width: 0;
+      height: auto;
       margin: 5px auto 15px;
+    }
+
+    .about-photo img {
+      display: block;
+      width: min(100%, 320px);
+      max-height: none;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 4px;
+    }
+
+    .about-photo figcaption {
+      float: none;
+      margin: .4rem 0 0;
+      text-align: center;
+      font-size: .7rem;
     }
   }
 </style>
-<figure class="about-photo">
-  <a href="https://opc.mfo.de/detail?photo_id=27652" target="_blank" rel="noopener noreferrer">
-    <img
-      src="../assets/dachille-mfo.jpeg"
-      style="max-height:135px; border-radius:1%;"
-      alt="Photo of Matteo D'Achille at MFO">
-  </a>
-  <figcaption style="font-size:0.45em; margin-top:-18px;color:#888;float:right;">
-    Photo credit: MFO / M. Ruf, 2025
-  </figcaption>
-</figure>
-
 <div class="about-me">
 
   <div>
+    <figure class="about-photo">
+      <a href="https://opc.mfo.de/detail?photo_id=27652" target="_blank" rel="noopener noreferrer">
+        <img
+          src="../assets/dachille-mfo.jpeg"
+          alt="Photo of Matteo D'Achille at MFO">
+      </a>
+      <figcaption>
+        Photo credit: MFO / M. Ruf, 2025
+      </figcaption>
+    </figure>
+
     <p>
       I am currently an associate professor (maître de conférences) at the
       <a href="https://iecl.univ-lorraine.fr/" target="_blank" rel="noopener noreferrer">Institut Élie Cartan de Lorraine</a>,

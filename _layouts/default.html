@@ -6,13 +6,16 @@
   <body class="theme-base-iecl">
 
     {% include sidebar.html %}
-    <button class="mobile-menu-backdrop" type="button" aria-label="Close navigation menu" tabindex="-1" hidden></button>
+    <button class="mobile-menu-backdrop" type="button" aria-label="Close navigation menu" aria-hidden="true" tabindex="-1"></button>
     <header class="mobile-header">
       <button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation menu">
         <span class="mobile-menu-icon" aria-hidden="true"></span>
         <span>Menu</span>
       </button>
-      <a class="mobile-brand" href="{{ site.baseurl }}">{{ site.title }}</a>
+      <a class="mobile-brand" href="{{ site.baseurl }}">
+        <span>{{ site.title }}</span>
+        <span class="mobile-institution">Institut Élie Cartan de Lorraine</span>
+      </a>
     </header>
 
     <main id="main-content" class="content container">
@@ -28,6 +31,8 @@
         const mobile = window.matchMedia("(max-width: 47.99em)");
         const focusableSelector = "a[href], button:not([disabled])";
         let isOpen = false;
+        const getFocusableElements = () =>
+          [...sidebar.querySelectorAll(focusableSelector)].filter((element) => element.getClientRects().length > 0);
 
         function setOpen(open, restoreFocus = false) {
           isOpen = mobile.matches && open;
@@ -46,14 +51,15 @@
             sidebar.removeAttribute("aria-hidden");
           }
           main.toggleAttribute("inert", isOpen);
-          backdrop.hidden = !isOpen;
+          backdrop.classList.toggle("is-visible", isOpen);
+          backdrop.toggleAttribute("aria-hidden", !isOpen);
           document.body.classList.toggle("mobile-menu-open", isOpen);
 
           toggle.setAttribute("aria-expanded", String(isOpen));
           toggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
 
           if (isOpen) {
-            sidebar.querySelector(focusableSelector)?.focus();
+            (sidebar.querySelector(".sidebar-nav a[href]") || sidebar.querySelector(focusableSelector))?.focus();
           } else if (restoreFocus && mobile.matches) {
             toggle.focus();
           }
@@ -77,21 +83,29 @@
           }
 
           if (event.key !== "Tab") return;
-          const focusable = [...sidebar.querySelectorAll(focusableSelector)];
+          const focusable = getFocusableElements();
           const first = focusable[0];
           const last = focusable[focusable.length - 1];
 
           if (!first || !last) return;
-          if (event.shiftKey && (document.activeElement === first || document.activeElement === toggle)) {
+          if (!sidebar.contains(document.activeElement)) {
             event.preventDefault();
-            (document.activeElement === toggle ? last : toggle).focus();
-          } else if (!event.shiftKey && document.activeElement === toggle) {
+            (event.shiftKey ? last : first).focus();
+          } else if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+          } else if (!event.shiftKey && document.activeElement === last) {
             event.preventDefault();
             first.focus();
           }
         });
 
-        mobile.addEventListener("change", () => setOpen(false));
+        const closeOnBreakpointChange = () => setOpen(false);
+        if (mobile.addEventListener) {
+          mobile.addEventListener("change", closeOnBreakpointChange);
+        } else {
+          mobile.addListener(closeOnBreakpointChange);
+        }
         setOpen(false);
       })();
     </script>
