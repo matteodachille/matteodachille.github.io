@@ -6,6 +6,9 @@ semester: S1
 hours: 70
 lang: French
 role: EI
+cours_materials: https://arche.univ-lorraine.fr/course/view.php?id=81800
+results_pdf: /downloads/Notes-Analyse1-L1Math25_26.pdf
+results_label: "Notes : interro, partiel et examen"
 nostudents:
 level: L1
 studtype: Mathematics students of UFR Mathématiques Informatique Mécanique

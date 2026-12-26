@@ -6,6 +6,9 @@ semester: S7
 #hours: 23.5
 lang: French
 role: CM
+cours_materials: https://arche.univ-lorraine.fr/course/view.php?id=89734
+results_pdf: /downloads/Notes-StatProba-M1Math26_27.pdf
+results_label: "Notes : examen partiel"
 nostudents:
 level: M1
 studtype: Mathematics students of UFR Mathématiques Informatique Mécanique

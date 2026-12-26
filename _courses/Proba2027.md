@@ -10,7 +10,7 @@ nostudents:
 level: L2
 studtype: Mathematics students of UFR Mathématiques Informatique Mécanique
 etab: université de Lorraine
-classnumber: 16
+classnumber: 17
 #groupnumber : 1
 ---
 

@@ -870,3 +870,26 @@ a.sidebar-nav-item:focus {
   color: #666;
   font-size: .9em;
 }
+
+.teaching-course-links {
+  margin-top: .25rem;
+}
+
+.teaching-course-link {
+  display: inline-block;
+  border: 1px solid currentColor;
+  padding: .05rem .35rem;
+  font-size: .72rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.content a.teaching-results-link {
+  color: #456b33;
+  border-color: #789b61;
+  background-color: #f1f5ed;
+}
+
+.teaching-results-link .fa {
+  margin-right: .15rem;
+}

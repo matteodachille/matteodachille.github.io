@@ -6,6 +6,7 @@ semester: S4
 hours: 30
 lang: French
 role: TD
+cours_materials: https://arche.univ-lorraine.fr/course/view.php?id=78317
 nostudents:
 level: L2
 studtype: Mathematics students of UFR Mathématiques Informatique Mécanique

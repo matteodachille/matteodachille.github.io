@@ -17,23 +17,29 @@ I currently teach for the [Laboratoire d’analyse et de mathématiques appliqu�
 
 
 ### Invited graduate or research-level courses
-<br/>
-
-_29.07.24 - 04.08.24_ &nbsp; *An invitation to random assignment problems*  &nbsp; <span style="font-size: .8rem"></span><br/>
-
-AESIM-CIMPA Summer School "Probability with / on random graphs:
-trees, networks, dimers, assignments", Nesin Mathematics Village, Turkey<br/>
-[**School webpage**](https://sites.google.com/view/probabilityinturkey/main){:target="_blank" rel="noopener noreferrer"}
-{: style="font-size: 15px; margin-left: 170px;" }
-
-Exercise sessions: [1]({{  site.baseurl }}assets/TD1-Nesin24.pdf){:target="_blank" rel="noopener noreferrer"}, [2]({{  site.baseurl }}assets/TD2-Nesin24.pdf){:target="_blank" rel="noopener noreferrer"}, [3]({{  site.baseurl }}assets/TD3-Nesin24.pdf){:target="_blank" rel="noopener noreferrer"}, [4]({{  site.baseurl }}assets/TD4-Nesin24.pdf){:target="_blank" rel="noopener noreferrer"}
-{: style="font-size: 18px; margin-left: 170px;" }
+<ul class="teaching-course-list">
+  <li class="teaching-course">
+    <div class="teaching-course-heading">
+      <strong>An invitation to random assignment problems</strong>
+    </div>
+    <div class="teaching-course-details">
+      29 July&ndash;4 August 2024 · AESIM-CIMPA Summer School “Probability with / on random graphs: trees, networks, dimers, assignments” · Nesin Mathematics Village, Turkey
+    </div>
+    <div class="teaching-course-links">
+      <a class="teaching-course-link" href="https://sites.google.com/view/probabilityinturkey/main" target="_blank" rel="noopener noreferrer">School webpage</a>
+      <a class="teaching-course-link" href="{{ site.baseurl }}assets/TD1-Nesin24.pdf" target="_blank" rel="noopener noreferrer">Exercise 1</a>
+      <a class="teaching-course-link" href="{{ site.baseurl }}assets/TD2-Nesin24.pdf" target="_blank" rel="noopener noreferrer">Exercise 2</a>
+      <a class="teaching-course-link" href="{{ site.baseurl }}assets/TD3-Nesin24.pdf" target="_blank" rel="noopener noreferrer">Exercise 3</a>
+      <a class="teaching-course-link" href="{{ site.baseurl }}assets/TD4-Nesin24.pdf" target="_blank" rel="noopener noreferrer">Exercise 4</a>
+    </div>
+  </li>
+</ul>
 
 ###  Regular Classes
 
 Total teaching experience: roughly {{ i }} heqTD
 
-Classes are grouped by academic year; each course shows its level, institution, eqTD hours and my role in it.
+Classes are grouped by academic year. Each course displays its level, institution, eqTD hours as well as my role in it.
 {: style="font-size: .9em" }
 
 <!--
@@ -51,6 +57,16 @@ Click on class name for details (beware, possibly in French!).
         <div class="teaching-course-details">
           {{ course.level }} &middot; {{ course.etab }}{% if course.hours %} &middot; {{ course.hours }}&nbsp;h{% endif %}{% if course.role %} &middot; {{ course.role }}{% endif %}
         </div>
+        {% if course.cours_materials or course.results_pdf %}
+        <div class="teaching-course-links">
+          {% if course.cours_materials %}
+          <a class="teaching-course-link" href="{{ course.cours_materials }}" target="_blank" rel="noopener noreferrer">Page ARCHE</a>
+          {% endif %}
+          {% if course.results_pdf %}
+          <a class="teaching-course-link teaching-results-link" href="{{ course.results_pdf }}" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-text-o" aria-hidden="true"></i> {{ course.results_label }}</a>
+          {% endif %}
+        </div>
+        {% endif %}
       </li>
       {% endfor %}
     </ul>
