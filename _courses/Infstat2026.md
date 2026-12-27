@@ -12,7 +12,7 @@ studtype: Mathematics students of UFR Mathématiques Informatique Mécanique
 etab: université de Lorraine
 classnumber: 11
 results_pdf: /downloads/Notes-StatInf-M1Math25_26.pdf
-results_label: "Notes : examen terminal et rattrapage"
+results_label: "Notes examen terminal et rattrapage"
 #groupnumber : 1
 ---
 

@@ -846,6 +846,33 @@ a.sidebar-nav-item:focus {
     margin-top:0.5em;
 }
 
+.gallery-table {
+  table-layout: fixed;
+}
+
+.gallery-table img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 0;
+}
+
+.gallery-caption {
+  margin: .65rem .25rem 1rem;
+  font-size: .9em;
+  line-height: 1.5;
+  text-align: left;
+}
+
+@media (max-width: 63.99em) {
+  .gallery-table,
+  .gallery-table tbody,
+  .gallery-table tr,
+  .gallery-table td {
+    display: block;
+    width: 100%;
+  }
+}
+
 .teaching-year-group + .teaching-year-group {
   margin-top: 1.5rem;
 }
@@ -858,6 +885,15 @@ a.sidebar-nav-item:focus {
   list-style: none;
   margin: 0 0 0 1.25rem;
   padding: 0;
+}
+
+.teaching-course-list-invited {
+  margin-left: 0;
+}
+
+.teaching-course-list-invited .teaching-course {
+  border: 0;
+  padding-left: 0;
 }
 
 .teaching-course {
@@ -873,23 +909,13 @@ a.sidebar-nav-item:focus {
 
 .teaching-course-links {
   margin-top: .25rem;
-}
-
-.teaching-course-link {
-  display: inline-block;
-  border: 1px solid currentColor;
-  padding: .05rem .35rem;
-  font-size: .72rem;
-  line-height: 1.4;
-  text-decoration: none;
-}
-
-.content a.teaching-results-link {
-  color: #456b33;
-  border-color: #789b61;
-  background-color: #f1f5ed;
+  font-size: .85em;
 }
 
 .teaching-results-link .fa {
   margin-right: .15rem;
+}
+
+.teaching-course-link + .teaching-course-link {
+  margin-left: .65rem;
 }

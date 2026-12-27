@@ -7,65 +7,56 @@ order: 7
 Visuals from my past or current research.
 {: style="font-size: 15px; margin-left: 0px" }
 
-<table>
+<table class="gallery-table">
   <tr>
 
     <td><div class="sketchfab-embed-wrapper" style="position: relative;
       overflow: hidden;
       width: 100%;
       padding-top: 100%;float:center;  margin-left: auto;
-        margin-right: auto;margin-top:10px;margin-bottom:40px;" > <iframe loading="lazy" style="  position: absolute;
+        margin-right: auto;margin-top:10px;margin-bottom:10px;" > <iframe loading="lazy" style="  position: absolute;
       top: 0;
       left: 0;
       bottom: 0;
       right: 0;
       width: 100%;
-      height: 100%;" title="Jewel" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/77038e94cc5f4053a0d62f2d50316256/embed?autospin=1"> </iframe>  </div> <p style="font-style: italic; font-size:15px;text-align: center;" >Jewel - sample of \( \mathcal{C}_3 \) in the \( \text{IPVT} \) of \(\mathbb{H}_3 \), ball model (<a href="./ipvt" target="_blank" rel="noopener noreferrer">more</a>)</p></td>
+      height: 100%;" title="Jewel" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/77038e94cc5f4053a0d62f2d50316256/embed?autospin=1"> </iframe>  </div>
+    <p class="gallery-caption">Jewel - sample of \( \mathcal{C}_3 \) in the \( \text{IPVT} \) of \(\mathbb{H}_3\), ball model (<a href="./ipvt" target="_blank" rel="noopener noreferrer">more</a>)</p></td>
 
         <td>
         <div class="sketchfab-embed-wrapper" style="position: relative;
         overflow: hidden;
         width: 100%;
         padding-top: 100%;float:center;  margin-left: auto;
-          margin-right: auto;margin-top:10px;margin-bottom:40px;" > <iframe loading="lazy" style="  position: absolute;
+          margin-right: auto;margin-top:10px;margin-bottom:10px;" > <iframe loading="lazy" style="position: absolute;
         top: 0;
         left: 0;
         bottom: 0;
         right: 0;
         width: 100%;
         height: 100%;" title="Foam" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/d5a6b8aac322480eb8ead3efe18d9e74/embed"> </iframe></div>
-          <p style="font-style: italic;
-          font-size:15px;
-            text-align: center;">Foam - sample of \( \partial\mathcal{C}_3 \) in the \( \text{IPVT} \) of \(\mathbb{H}_3 \), UHS model (<a href="./ipvt" target="_blank" rel="noopener noreferrer">more</a>)</p>
+          <p class="gallery-caption">Foam - sample of \( \partial\mathcal{C}_3 \) in the \( \text{IPVT} \) of \(\mathbb{H}_3 \), UHS model (<a href="./ipvt" target="_blank" rel="noopener noreferrer">more</a>)</p>
         </td>
    </tr>
    <tr>
-   <td><img loading="lazy" src="./assets/portrait_C2.png" align="right" alt="4" width = 330px height = 310px>
+   <td><img loading="lazy" src="./assets/portrait_C2.png" alt="4" width="660" height="643">
 
-   <p style="font-style: italic;
-   font-size:15px;
-     text-align: center;">Portrait of \( \mathcal{C}_2 \) in the \( \text{IPVT} \) of \(\mathbb{H}_2 \) in 36 samples, disk model (<a href="https://arxiv.org/abs/2303.16831" target="_blank" rel="noopener noreferrer">paper</a>)</p>
+   <p class="gallery-caption">Portrait of \( \mathcal{C}_2 \) in the \( \text{IPVT} \) of \(\mathbb{H}_2 \) in 36 samples, disk model (<a href="https://arxiv.org/abs/2303.16831" target="_blank" rel="noopener noreferrer">paper</a>)</p>
  </td>
-   <td><img loading="lazy" src="./assets/causal.png" align="right" alt="4" width = 350px height = 290px>
+   <td><img loading="lazy" src="./assets/causal.png" alt="4" width="700" height="378">
 
-   <p style="font-style: italic;
-   font-size:15px;
-     text-align: center;">Slice of \(\text{Causal}(T)\), where \(T\) is a sample of a  <br/> 3/2-stable critical BGW tree conditioned to survive  <br/> forever (<a href="https://arxiv.org/abs/1710.03137" target="_blank" rel="noopener noreferrer">model</a>)</p>
+   <p class="gallery-caption">Slice of \(\text{Causal}(T)\), where \(T\) is a sample of a 3/2-stable critical BGW tree conditioned to survive forever (<a href="https://arxiv.org/abs/1710.03137" target="_blank" rel="noopener noreferrer">model</a>)</p>
  </td>
 
    </tr>
    <tr>
-   <td><img loading="lazy" src="./assets/minusllarge_Z2_200x200.png" align="right" alt="4" width = 350px height = 310px>
+   <td><img loading="lazy" src="./assets/minusllarge_Z2_200x200.png" alt="4" width="734" height="734">
 
-   <p style="font-style: italic;
-   font-size:15px;
-     text-align: center;">Portion of a sample of \( \lambda {\bf SF}(\mathbb{Z}_2) \) <br/> for small \( \lambda \). Sampling: Wilson's algorithm <br/>  with uniform killing rate (<a href="https://arxiv.org/abs/2403.11740" target="_blank" rel="noopener noreferrer">model</a>)</p>
+   <p class="gallery-caption">Portion of a sample of \( \lambda {\bf SF}(\mathbb{Z}_2) \) for small \( \lambda \). Sampling: Wilson's algorithm with uniform killing rate (<a href="https://arxiv.org/abs/2403.11740" target="_blank" rel="noopener noreferrer">model</a>)</p>
   </td>
-<td><img loading="lazy" src="./assets/lsfz3.png" align="right" alt="4" width = 350px height = 310px>
+<td><img loading="lazy" src="./assets/lsfz3.png" alt="4" width="700" height="700">
 
-<p style="font-style: italic;
-font-size:15px;
-  text-align: center;">Portion of a sample of \( \lambda {\bf SF}(\mathbb{Z}_3) \) <br/> for small \( \lambda \). Sampling: Wilson's algorithm <br/> with uniform killing rate (<a href="https://arxiv.org/abs/2403.11740" target="_blank" rel="noopener noreferrer">model</a>)</p>
+<p class="gallery-caption">Portion of a sample of \( \lambda {\bf SF}(\mathbb{Z}_3) \) for small \( \lambda \). Sampling: Wilson's algorithm with uniform killing rate (<a href="https://arxiv.org/abs/2403.11740" target="_blank" rel="noopener noreferrer">model</a>)</p>
 </td>
 <!--<td><img loading="lazy" src="./assets/brownianloop-n8192.png" align="right" alt="4" width = 350px height = 310px>
 
@@ -77,33 +68,27 @@ font-size:15px;
    <tr>
 
 
-      <td><img loading="lazy" src="./assets/cesaro.png" align="right" alt="4" width = 350px height = 310px>
+      <td><img loading="lazy" src="./assets/cesaro.png" alt="4" width="832" height="811">
 
-      <p style="font-style: italic;
-      font-size:15px;
-        text-align: center;">Optimal assignment on the 3/2-Cesàro fractal <br/>  (from my <a href="https://theses.hal.science/tel-03098672v1/document#page=202.15" target="_blank" rel="noopener noreferrer">PhD thesis</a>)</p>
+      <p class="gallery-caption">Optimal assignment on the 3/2-Cesàro fractal (from my <a href="https://theses.hal.science/tel-03098672v1/document#page=202.15" target="_blank" rel="noopener noreferrer">PhD thesis</a>)</p>
   </td>
-  <td><img loading="lazy" src="./assets/peano.png" align="right" alt="4" width = 350px height = 310px>
+  <td><img loading="lazy" src="./assets/peano.png" alt="4" width="700" height="682">
 
-  <p style="font-style: italic;
-  font-size:15px;
-    text-align: center;">Optimal assignment on the 3/2-Peano fractal <br/> (from my <a href="https://theses.hal.science/tel-03098672v1/document#page=202.15" target="_blank" rel="noopener noreferrer">PhD thesis</a>)</p>
+  <p class="gallery-caption">Optimal assignment on the 3/2-Peano fractal (from my <a href="https://theses.hal.science/tel-03098672v1/document#page=202.15" target="_blank" rel="noopener noreferrer">PhD thesis</a>)</p>
 </td>
   </tr>
    <tr>
 
 
-      <td><img loading="lazy" src="./assets/Tcrit-L33.png" align="right" alt="4" width = 350px height = 310px>
+      <td><img loading="lazy" src="./assets/Tcrit-L33.png" alt="4" width="495" height="483">
 
-      <p style="font-style: italic;
-      font-size:15px;
-        text-align: center;">Near-critical configuration of ferromagnetic n.n. <br/>\( XY \)  model in \( [1,33]^2 \) with free boundary conditions</p>
+      <p class="gallery-caption">Near-critical configuration of ferromagnetic n.n. \( XY \) model in \( [1,33]^2 \) with free boundary conditions</p>
   </td>
-  <td><img loading="lazy" src="./assets/quasi_N6.gif" align="right" alt="4" width = 350px height = 310px>
+  <td><a href="./assets/quasi_N6.gif" target="_blank" rel="noopener noreferrer">
+    <img loading="lazy" src="./assets/quasi_N6-poster.png" alt="Still preview of random matrix spectrum near z = 1; click to view animation" width="350" height="322">
+  </a>
 
-  <p style="font-style: italic;
-  font-size:15px;
-    text-align: center;">Spectrum of certain random matrices under investigation. Zoom around \( z=1 \)</p>
+  <p class="gallery-caption">Spectrum of certain random matrices under investigation. Zoom around \( z=1 \). <a href="./assets/quasi_N6.gif" target="_blank" rel="noopener noreferrer">View animation</a></p>
 </td>
   </tr>
 

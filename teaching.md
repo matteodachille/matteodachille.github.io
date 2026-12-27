@@ -17,7 +17,7 @@ I currently teach for the [Laboratoire d’analyse et de mathématiques appliqu�
 
 
 ### Invited graduate or research-level courses
-<ul class="teaching-course-list">
+<ul class="teaching-course-list teaching-course-list-invited">
   <li class="teaching-course">
     <div class="teaching-course-heading">
       <strong>An invitation to random assignment problems</strong>
