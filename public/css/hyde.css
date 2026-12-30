@@ -846,6 +846,10 @@ a.sidebar-nav-item:focus {
     margin-top:0.5em;
 }
 
+.supervision-details[open] > summary + p {
+  margin-top: 1rem;
+}
+
 .gallery-table {
   table-layout: fixed;
 }

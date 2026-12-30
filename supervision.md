@@ -24,8 +24,8 @@ I have/had the pleasure of supervising the following **18** students:
 #### 2022
 {: .no_toc}
 -->
-<details markdown="1">
-  <summary style="font-size: 16px;">Details</summary>
+<details class="supervision-details" markdown="1">
+  <summary style="font-size: 16px;">3 students. View list</summary>
 
 Achim Schlather, 30.09.2026 (co-supervision with J. Levillain and P. Moyal) <br/>
  _The Poissonian limit of the Quarck random assignment model and its application to satellite data_ <br/>
@@ -58,8 +58,8 @@ acquisition_ - [<i class="fa fa-file-pdf-o" aria-hidden="true"></i>]({{ site.bas
 
 {: .no_toc}
 
-<details markdown="1">
-  <summary style="font-size: 16px;">Details</summary>
+<details class="supervision-details" markdown="1">
+  <summary style="font-size: 16px;">11 students. View list</summary>
 Marie-Carmel Chompret, 22.06.2026 (co-supervision with T. Wurzbacher) <br/>
   _Combien de feuilles sont contenues dans un arbre couvrant uniforme d’un graphe complet à n sommets ?_ <br/>
   M1 Mathématiques et Applications, UFR MIM, Université de Lorraine, Metz
@@ -121,8 +121,8 @@ Justin Carrion, Tristan Schweiss, 03.07.2025 (co-supervision with L.Ganassali) <
 
 {: .no_toc}
 
-<details markdown="1">
-  <summary style="font-size: 16px;">Details</summary>
+<details class="supervision-details" markdown="1">
+  <summary style="font-size: 16px;">5 students. View list</summary>
  Mathys Brugier, Tony Hajjar, Théotime Niault, Simon Objois, Adam R., 16.05.2024 <br/>
   _Répulsion de zéros de Yang-Lee aléatoires_ - [<i class="fa fa-file-pdf-o" aria-hidden="true"></i>]({{ site.baseurl }}downloads/BrujerHajjarNiaultObjoisRozentalis.pdf){:target="_blank" rel="noopener noreferrer"}<br/>
   L3 Double Diplôme Magistère, Université Paris-Saclay, Orsay

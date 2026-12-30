@@ -15,4 +15,4 @@ classnumber: 18
 
 <br/>
 
-Roughly the first half of the class is delivered by Valentin Féray in Nancy.
+Roughly the first half of the class is delivered by Valentin Féray (in Nancy).
